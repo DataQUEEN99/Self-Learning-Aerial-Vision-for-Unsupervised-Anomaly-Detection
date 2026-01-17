@@ -1,0 +1,2 @@
+# Self-Learning-Aerial-Vision-for-Unsupervised-Anomaly-Detection
+AeroMind is a self-learning aerial vision system that analyzes drone-captured imagery to detect unknown visual anomalies. It uses unsupervised deep learning to model normal infrastructure appearance without relying on labeled data. The system highlights subtle deviations and supports early risk discovery in large-scale infrastructure monitoring.
